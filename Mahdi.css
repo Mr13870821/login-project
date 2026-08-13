@@ -1,0 +1,27 @@
+.div{
+text-align: center;
+
+
+}
+
+.input{
+    border: 1px solid rgb(155, 155, 155);
+    border-radius: 10px;
+    padding: 7px;
+}
+
+.button{
+border: 1px solid rgb(126, 125, 126);
+background-color: rgb(209, 207, 207);
+border-radius: 10px 20px;
+margin-top: 10px;
+padding: 10px;
+cursor: pointer;
+}
+
+html{
+
+font-family: 'Segoe UI';
+
+
+}

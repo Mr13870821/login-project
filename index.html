@@ -1,0 +1,48 @@
+<html>
+
+<head>
+
+    <link rel="stylesheet" href="Mahdi.css">
+
+</head>
+
+<body>
+<div class="div">
+<h1>login</h1>
+<br>
+<input id="imobile" type="tel" class="input" maxlength="11">
+<br>
+<button onclick="login()" class="button" >Enter</button>
+
+
+</div>
+
+</body>
+
+</html>
+
+
+<script>
+
+function login(){
+
+    var mobile = document.getElementById("imobile").value;
+     
+    if(mobile.length <11 || mobile.length >11){
+     alert("مشترک گرامی شماره ی وارد شده اشتباه است ");
+     return;
+    }
+   
+
+    if(mobile.substring(0,2)!='09'){
+     alert("لطفا در وارد کردن شماره دقت کنید");
+     return;
+    }
+
+
+}
+
+
+
+
+</script>
